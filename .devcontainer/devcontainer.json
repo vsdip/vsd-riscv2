@@ -10,6 +10,5 @@
   },
   "overrideCommand": false,
   "remoteUser": "root",
-  "containerEnv": { "DISPLAY": ":1" },
-  "postStartCommand": "supervisord -c /etc/supervisor/conf.d/vnc.conf"
+  "containerEnv": { "DISPLAY": ":1" }
 }
