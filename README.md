@@ -70,17 +70,19 @@ The following steps show how to use a full Linux desktop inside your Codespace a
 
 ---
 
-## Step 6. Launch the noVNC Desktop
+## Step 6. Open the noVNC Desktop
+
+The RISC-V tools are installed when the dev container is built. The desktop starts automatically whenever the container starts, and port `6080` is forwarded and opened in a browser.
+
+If the browser does not open automatically:
 
 1. In your Codespace, click the **PORTS** tab.
-
 2. Look for the forwarded port named **noVNC Desktop (6080)**.
-
 3. Click the **Forwarded Address** link.
 
    ![noVNC port](images/2.png)
 
-4. A new browser tab opens with a directory listing. Click **`vnc_lite.html`**.
+4. If a directory listing appears, click **`vnc_lite.html`**.
 
    ![noVNC directory listing](images/3.png)
 
